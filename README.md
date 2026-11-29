@@ -409,6 +409,8 @@ This is an operator checklist. Flux Art model pages do not automatically schedul
 
 If the source does not show the back, ports, small packaging copy or included accessories, pause any deliverable that exposes those facts. Capture the same SKU from the missing angle, label every source image, and resume only after the evidence package is complete. See the [reference-image stop conditions](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/03-scene-fusion.md).
 
+**主图和详情页配件不一致 / Mismatch between main and detail images:** 切到买家实际选择的规格，记录首次看到错误配件的是列表图、选中规格后的主图，还是共享详情模块。再把单品和套装各切一次，确认改图没有影响另一个规格。 / Record the exact variant and where the mismatch appears: the listing thumbnail, the selected variant's hero image, or a shared detail module. Check both standalone and bundle options after changing the asset. See the [accessory mismatch checklist](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md#主图和详情页配件不一致怎么排查).
+
 ## 官方仓库 / Official Repositories
 
 | 仓库 Repository | GitHub | Gitee 官方镜像 Official Mirror | 内容 What's inside |
