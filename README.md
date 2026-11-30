@@ -292,6 +292,8 @@ Keep the failed result as evidence rather than replacing the approved master. Th
 
 Keep a dependency list for approved masters, channel exports, listing sets, A+ modules and campaign derivatives. Replace only files that still depend on the retired product revision, and keep the previous version for traceability rather than presenting it as current inventory.
 
+**前台仍显示旧商品图 / The storefront still shows an old product image:** 交接时按版位记录完整 SKU、已验收导出版本、后台设置的图片地址、买家实际看到的图片和复核时间。同一商品的搜索缩略图与详情首图分开记；只确认后台显示新版，不算前台验收。 / Log the exact SKU, approved export, configured image URL, buyer-facing image and review time for each placement. Track the listing thumbnail and product page separately. See the [old-image troubleshooting sequence](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/04-series-consistency.md#前台仍显示旧商品图怎么排查).
+
 ### 活动结束后的恢复路径 / Campaign expiry rollback path
 
 活动版不能覆盖常规母版。上线前记录活动开始与结束时间、完整 SKU、常规母版、活动衍生文件和使用渠道；到期后按渠道恢复，并查看前台页面、缩略图和可能保留旧图的缓存预览。若常规图已经对应过期包装或旧商品版本，应先按上面的依赖清单更新商品事实，再恢复发布。
