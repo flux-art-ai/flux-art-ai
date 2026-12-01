@@ -12,6 +12,8 @@ Flux Art aggregates 50+ image & video models ([GPT Image 2.6](https://flux-art.c
 
 **Making a product image?** Start with the [English GPT Image 2 product-photo guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/en/gpt-image-2.md) for a new hero image, or the [GPT Image 2.5 English guide](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/README_EN.md) for a bounded edit. If only the storefront thumbnail clips the product, check the crop before editing the photo.
 
+**暂停模型与历史任务 / Paused models and past tasks.** 如果历史任务不能用原模型重新生成，先对照[11 月 30 日公告](https://flux-art.cn/zh/changelog)里的完整型号，不要只凭系列名判断。仍能取得的原素材、提示词和已验收成品可以用于新的任务，结果要重新验收。/ Match the exact model to the [November 30 notice](https://flux-art.cn/en/changelog). Where still accessible, reuse the source assets and brief in a new task; do not treat it as a rerun of the paused model.
+
 **白鞋铺在白底上看不清鞋底边缘？** 先放大实拍原图：原图也看不清，先补拍；原图清楚而成品看不清，再按[白底图排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/01-white-background.md)定位丢边的环节。 / For a white product on white, check the source photo first: reshoot if the original edge is unreadable; troubleshoot the edit or export only if the edge is clear in the source.
 
 ## 给一批现有图片统一加水印
