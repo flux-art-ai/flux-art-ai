@@ -14,6 +14,8 @@ Flux Art aggregates 50+ image & video models ([GPT Image 2.6](https://flux-art.c
 
 **暂停模型与历史任务 / Paused models and past tasks.** 如果历史任务不能用原模型重新生成，先对照[11 月 30 日公告](https://flux-art.cn/zh/changelog)里的完整型号，不要只凭系列名判断。仍能取得的原素材、提示词和已验收成品可以用于新的任务，结果要重新验收。/ Match the exact model to the [November 30 notice](https://flux-art.cn/en/changelog). Where still accessible, reuse the source assets and brief in a new task; do not treat it as a rerun of the paused model.
 
+**模型不见了，还是任务没结束？ / Separate a missing model from a pending task.** 选择器找不到型号，先核对工作台、图片或视频模式与完整名称；若已有任务，先在任务记录里查状态，不连续点击生成。[GPT Image 2.5 入口与任务排查](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/access-troubleshooting.md)。 / Check the workspace, media type and full model name if an option is missing. If a task already exists, check its status before submitting again.
+
 **白鞋铺在白底上看不清鞋底边缘？** 先放大实拍原图：原图也看不清，先补拍；原图清楚而成品看不清，再按[白底图排查](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/01-white-background.md)定位丢边的环节。 / For a white product on white, check the source photo first: reshoot if the original edge is unreadable; troubleshoot the edit or export only if the edge is clear in the source.
 
 ## 给一批现有图片统一加水印
