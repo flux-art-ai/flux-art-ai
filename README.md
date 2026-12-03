@@ -44,6 +44,8 @@ Flux Art 的[隐私政策](https://flux-art.net/privacy)说明，用户提示词
 
 The [Privacy Policy](https://flux-art.net/privacy) says user prompts, uploaded materials and outputs are not used to train, fine-tune or otherwise develop machine-learning models. Third-party providers still process data under their own policies. Confirm rights to the source material and review the relevant provider terms before upload; “not used for training” does not mean zero retention, zero processing or a regulatory certification.
 
+**参考图已经选中，任务提交了吗？ / Does an attached reference mean the job was submitted?** 参考图显示在输入区，不代表已生成任务。中途断线时，把交接记录分成「已选素材版本」和「已有任务记录」两项。/ Record the attached file version and the job reference separately. If the connection drops after submission, check the existing job before retrying. See the [商品参考图排查 / Reference upload guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-reference-upload-stuck.md).
+
 ## 商品图局部编辑：圈选、标注与复核 / Bounded product-image edits
 
 Flux Art 的图片精细编辑工作流可在生成前用自由绘制、文字、箭头或形状指出修改意图，并可撤销重做。标注不是像素蒙版；上传素材和工具可见选项仍按当前工作台及所选模型确认。先从已验收原图圈定一个区域，写明目标与保留项，再检查标注边界附近的商品轮廓、包装文字、颜色和未修改区域。/ Use annotations to communicate a bounded edit, then review the whole product and the area around the mark. They do not guarantee pixel-level isolation.
