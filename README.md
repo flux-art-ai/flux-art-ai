@@ -90,6 +90,8 @@ For API automation, verify `doubao-seedream-5-0-pro-260628` and its accepted fie
 
 For a practical product-video workflow, see the [Seedance 2.5 ecommerce guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5.md). Seedance is a video-model entry, separate from GPT Image 2.5 image generation and editing.
 
+**把图片交给视频同事前 / Before handing an image to a video editor:** 写清是否允许用作正式开场、对应的 SKU 和需要实拍证明的细节。/ Mark whether the still is approved for the opening shot or only for concept direction, and identify the exact SKU. See [商品视频首帧 / Choosing an opening image](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md).
+
 ### Seedance 2.0 网页入口与 API ID / Web entry and API ID
 
 制作产品视频或广告短片时，从 [Seedance 2.0 中文入口](https://flux-art.cn/zh/models/seedance-2-0)或 [English entry](https://flux-art.cn/en/models/seedance-2-0)进入浏览器工作台。网页路径使用 `seedance-2-0`，当前 [Flux Art API Reference](https://flux-art.net/zh/openapi/reference)列出的 OpenAPI 模型 ID 则是 `doubao-seedance-2-0-260128`；两者不能互换。
