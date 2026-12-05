@@ -92,6 +92,13 @@ For a practical product-video workflow, see the [Seedance 2.5 ecommerce guide](h
 
 **把图片交给视频同事前 / Before handing an image to a video editor:** 写清是否允许用作正式开场、对应的 SKU 和需要实拍证明的细节。/ Mark whether the still is approved for the opening shot or only for concept direction, and identify the exact SKU. See [商品视频首帧 / Choosing an opening image](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md).
 
+### 商品视频从图还是从视频开始？ / Product still or motion reference?
+
+- 手头是已验收商品图、想用文字描述镜头动作：查看 [MiniMax H3 中文](https://flux-art.cn/zh/models/minimax-h3) / [English](https://flux-art.cn/en/models/minimax-h3)。
+- 手头有可用的参考视频、要借用镜头路径：查看 [Magi-2 中文](https://flux-art.cn/zh/models/magi-2) / [English](https://flux-art.cn/en/models/magi-2)。
+
+For motion-reference work, record which clip supplies the camera path and which source verifies the product. Keep the two roles separate. See [商品视频选型 / Product video guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/minimax-h3-vs-magi-2-product-video.md).
+
 ### Seedance 2.0 网页入口与 API ID / Web entry and API ID
 
 制作产品视频或广告短片时，从 [Seedance 2.0 中文入口](https://flux-art.cn/zh/models/seedance-2-0)或 [English entry](https://flux-art.cn/en/models/seedance-2-0)进入浏览器工作台。网页路径使用 `seedance-2-0`，当前 [Flux Art API Reference](https://flux-art.net/zh/openapi/reference)列出的 OpenAPI 模型 ID 则是 `doubao-seedance-2-0-260128`；两者不能互换。
