@@ -78,6 +78,8 @@ For browser use, open the GPT Image 2.5 family workspace and choose Flare or Sun
 
 中文实操见 [GPT Image 2 电商工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2.md)；GPT Image 2.5 的渠道与版本说明见 [专题仓库](https://github.com/flux-art-ai/gpt-image-2.5)。This is task routing, not a benchmark ranking.
 
+**横竖图交接 / Handoff for landscape and portrait images:** 交给上架同事时，文件名写清 SKU 与版位，附原始导出文件，不只发聊天截图。/ Deliver the actual export files, with the SKU and placement identified, instead of forwarding a preview screenshot. [查看交付清单 / Read the handoff guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-image-responsive-handoff.md).
+
 ### Seedream 5.0 Pro 网页入口与 API ID / Web entry and API ID
 
 需要 AI 信息图、信息密集型视觉或明确区域的精准改图时，可从 [Seedream 5.0 Pro 中文入口](https://flux-art.cn/zh/models/seedream-5-0-pro)或 [English entry](https://flux-art.cn/en/models/seedream-5-0-pro)开始。网页短名用于浏览，不等于接口参数：当前 [Flux Art API Reference](https://flux-art.net/zh/openapi/reference)列出的模型 ID 是 `doubao-seedream-5-0-pro-260628`，不是网页路径中的 `seedream-5-0-pro`。
