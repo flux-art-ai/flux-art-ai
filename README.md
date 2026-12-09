@@ -101,6 +101,10 @@ For a practical product-video workflow, see the [Seedance 2.5 ecommerce guide](h
 
 For motion-reference work, record which clip supplies the camera path and which source verifies the product. Keep the two roles separate. See [商品视频选型 / Product video guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/minimax-h3-vs-magi-2-product-video.md).
 
+### HappyWan 商品视频 / HappyWan product video
+
+[HappyWan 中文入口](https://flux-art.cn/zh/models/happywan) · [English workspace](https://flux-art.cn/en/models/happywan)。将已验收的 GPT Image 2 商品图交给视频同事时，注明那张图能确认哪个视角、哪些动作另有实拍依据。 / When reusing an approved GPT Image 2 still, mark the view it verifies and provide separate evidence for any product movement. [短镜头与连续动作 / Shot duration guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/happywan-product-video-duration.md)
+
 ### Seedance 2.0 网页入口与 API ID / Web entry and API ID
 
 制作产品视频或广告短片时，从 [Seedance 2.0 中文入口](https://flux-art.cn/zh/models/seedance-2-0)或 [English entry](https://flux-art.cn/en/models/seedance-2-0)进入浏览器工作台。网页路径使用 `seedance-2-0`，当前 [Flux Art API Reference](https://flux-art.net/zh/openapi/reference)列出的 OpenAPI 模型 ID 则是 `doubao-seedance-2-0-260128`；两者不能互换。
