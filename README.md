@@ -159,6 +159,10 @@ Nano Banana 2.1 页面还提供可选的网页搜索、图片搜索或两者同�
 
 Flux Art 当前 [Nano Banana 2.1 工作台](https://flux-art.cn/zh/models/nano-banana-2-1)的输入表单不接收 PDF 或视频文件。若任务需要从手册或视频中参考画面，先从有权使用的材料中导出相关页面图或静帧，再作为图片参考提交；记录来源页码或时间码，并用商品主数据核验 SKU、规格和包装文字。此限制描述的是 Flux Art 当前表单，不代表对模型提供方其他产品或接口的判断。/ The current Flux Art form does not accept PDF or video files. Export relevant pages or still frames from materials you are authorized to use, then submit them as image references. Keep page/timecode provenance and verify product facts against approved records. This describes the current Flux Art form, not every product or API from the model provider.
 
+### Nano Banana 3：怎样核对输出？ / How to check output options
+
+上面的版本对照聚焦已有独立专题的型号。Nano Banana 3 已接入 Flux Art，实际可选型号与输出请查[中文图片工作台](https://flux-art.cn/zh/ai-image)或 [English workspace](https://flux-art.cn/en/ai-image)。交稿前让接手者测试移动一层或修改一个字。 / Google's layered-output documentation does not establish what your Flux Art workspace exports. Test one layer move or text edit in the editor that will receive the file. [交付检查 / Editable handoff guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)
+
 ## 商品主体抠图与透明 PNG / Product cutouts and transparent PNGs
 
 需要从单张图片中提取指定主体时，可打开[智能抠图中文工具](https://flux-art.cn/zh/ai-tools/remove-background)或 [Background Remover English tool](https://flux-art.cn/en/ai-tools/remove-background)。工具页说明可描述保留主体并输出透明 PNG，同时提醒细节与构图可能变化。提交前后都对照原图检查边缘、孔洞、标签、颜色和透明部件；结果未通过时，不要把它作为商品事实基线。
