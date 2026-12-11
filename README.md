@@ -78,6 +78,8 @@ For browser use, open the GPT Image 2.5 family workspace and choose Flare or Sun
 
 中文实操见 [GPT Image 2 电商工作流](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/gpt-image-2.md)；GPT Image 2.5 的渠道与版本说明见 [专题仓库](https://github.com/flux-art-ai/gpt-image-2.5)。This is task routing, not a benchmark ranking.
 
+**两种状态还是两款商品？ / Two states or two products?** 同一件商品的展开和收起，用[实拍前后对照指南 / matched-photo guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-before-after.md)；不同型号的容量、配件等差异，用[规格对比指南 / model comparison guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/a-plus-product-comparison.md)。Use matching photographs for two states of one item and verified specifications for differences between models.
+
 **横竖图交接 / Handoff for landscape and portrait images:** 交给上架同事时，文件名写清 SKU 与版位，附原始导出文件，不只发聊天截图。/ Deliver the actual export files, with the SKU and placement identified, instead of forwarding a preview screenshot. [查看交付清单 / Read the handoff guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-image-responsive-handoff.md).
 
 ### Seedream 5.0 Pro 网页入口与 API ID / Web entry and API ID
