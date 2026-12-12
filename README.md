@@ -163,7 +163,7 @@ Flux Art 当前 [Nano Banana 2.1 工作台](https://flux-art.cn/zh/models/nano-b
 
 ### Nano Banana 3：怎样核对输出？ / How to check output options
 
-上面的版本对照聚焦已有独立专题的型号。Nano Banana 3 已接入 Flux Art，实际可选型号与输出请查[中文图片工作台](https://flux-art.cn/zh/ai-image)或 [English workspace](https://flux-art.cn/en/ai-image)。交稿前让接手者测试移动一层或修改一个字。 / Google's layered-output documentation does not establish what your Flux Art workspace exports. Test one layer move or text edit in the editor that will receive the file. [交付检查 / Editable handoff guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)
+想直接使用 Nano Banana 3，请打开 [中文专题](https://flux-art.cn/zh/models/nano-banana-3)或 [English model page](https://flux-art.cn/en/models/nano-banana-3)，再选生成或图片编辑。需要更大的静态图，先算裁切后还剩多少像素；需要交可改文字的稿件，先查实际导出格式。 / Open the model page to generate or edit. Decide raster resolution from the required crop, and confirm editable handoff separately. [分辨率选用 / Resolution guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-8k-product-images.md) · [分层交付 / Editable handoff](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-3-product-layers.md)
 
 ## 商品主体抠图与透明 PNG / Product cutouts and transparent PNGs
 
