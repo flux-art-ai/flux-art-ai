@@ -94,6 +94,8 @@ For API automation, verify `doubao-seedream-5-0-pro-260628` and its accepted fie
 
 For a practical product-video workflow, see the [Seedance 2.5 ecommerce guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5.md). Seedance is a video-model entry, separate from GPT Image 2.5 image generation and editing.
 
+**Seedance 2.5 Flash 是独立入口 / Flash has its own model page:** [中文](https://flux-art.cn/zh/models/seedance-2-5-flash) · [English](https://flux-art.cn/en/models/seedance-2-5-flash)。新镜头若只需简单的平移，先写方向与结束位置；需要匹配已有片段的节奏，才加入获准参考。 / Describe simple camera moves in words; use authorized footage to match timing. [商品运镜指南 / Product camera moves](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-5-flash-product-camera.md)
+
 **把图片交给视频同事前 / Before handing an image to a video editor:** 写清是否允许用作正式开场、对应的 SKU 和需要实拍证明的细节。/ Mark whether the still is approved for the opening shot or only for concept direction, and identify the exact SKU. See [商品视频首帧 / Choosing an opening image](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-video-first-frame.md).
 
 ### 商品视频从图还是从视频开始？ / Product still or motion reference?
