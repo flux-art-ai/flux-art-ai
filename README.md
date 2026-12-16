@@ -250,6 +250,7 @@ After image review, write a concise filename and alt text from the final visible
 |---|---|---|
 | 包装文字、标题、数字和单位 | 从商品包装或已批准文案逐字抄录，标记不能改写的字段 | 用 [GPT Image 2.5](https://flux-art.cn/zh/models/gpt-image-2-5)生成或局部编辑，并按[文字与版式教程](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/text-and-layout.md)校对 |
 | 包装条码 / Package barcode | 核对当前 SKU 和包装版本，记录批准编码 / Record the approved code for that SKU and packaging version | 文件能扫但读错内容，也不能交付。/ Reject a readable but incorrect code. [导出与扫码检查 / Barcode review guide](https://github.com/flux-art-ai/gpt-image-2.5/blob/main/docs/product-barcode-editing.md) |
+| 接口面 / Port-side photo | 给每张实拍标明 SKU 和拍摄面；不要拿同系列款补背面。/ Label each photo with its SKU and side; do not borrow a rear view from another variant. | 检查导出里的可见开口，再查店铺裁切。/ Compare the exported ports, then check the storefront crop. [接口数量排查 / Port-count checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/gpt-image-2-product-port-count.md) |
 | 颜色、容量、尺寸等 SKU 属性 | 一行只记录一个完整 SKU，不把颜色与规格拆开猜测 | 进入 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)，逐图对照 SKU 标签 |
 | 卖点、参数和配件清单 | 保留来源与版本，只使用已核实内容 | 进入 [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content)，按[详情页资料表](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/05-detail-page.md)验收 |
 
