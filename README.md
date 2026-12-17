@@ -161,6 +161,8 @@ Nano Banana 2.1 页面还提供可选的网页搜索、图片搜索或两者同�
 
 **参考图怎么变横了？ / Why does my reference look sideways?** 比较同一文件的本地显示、上传预览和下载结果。若预览就歪，先换成方向已经校正的单张副本，不先切模型。 / If the upload preview is already sideways, verify and re-upload a correctly oriented copy before changing models. [方向排查 / Orientation checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-orientation.md)
 
+**透明瓶商品图怎么交接？ / How do I hand off a clear-bottle product image?** 附一张同 SKU 的正对原片，标明瓶肩、标签和看得见的真实液面；净含量另附批准资料。 / Include a straight-on photo showing the bottle shoulder, label and visible fill line; keep approved net quantity data separate. [液面验收 / Fill-line checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
+
 ### Nano Banana 2.1 能直接上传 PDF 或视频吗？ / Can Nano Banana 2.1 take PDFs or videos directly?
 
 Flux Art 当前 [Nano Banana 2.1 工作台](https://flux-art.cn/zh/models/nano-banana-2-1)的输入表单不接收 PDF 或视频文件。若任务需要从手册或视频中参考画面，先从有权使用的材料中导出相关页面图或静帧，再作为图片参考提交；记录来源页码或时间码，并用商品主数据核验 SKU、规格和包装文字。此限制描述的是 Flux Art 当前表单，不代表对模型提供方其他产品或接口的判断。/ The current Flux Art form does not accept PDF or video files. Export relevant pages or still frames from materials you are authorized to use, then submit them as image references. Keep page/timecode provenance and verify product facts against approved records. This describes the current Flux Art form, not every product or API from the model provider.
