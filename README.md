@@ -159,6 +159,8 @@ Nano Banana 2.1 页面还提供可选的网页搜索、图片搜索或两者同�
 
 交接 Nano Banana 2.1 商品图时，在文件清单标明 SKU、已核对的颜色基准，以及哪些文件只用于结构或背景。接手的人可以据此复现原来的单图样稿，不必把整包素材再次上传。 / When handing off a Nano Banana 2.1 job, label the SKU, the approved color reference, and files that are for construction or background only. [参考图颜色分工 / Reference-photo roles](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-color-conflict.md)
 
+**日景和夜景分别交接 / Hand off day and night scenes separately.** 保留同一份实拍母版，给两份成片各写明布景和使用位置。 / Keep one source photo and label each export with its lighting brief and placement. [两版场景指南 / Day and night scene guide](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-day-night-scenes.md)
+
 **参考图怎么变横了？ / Why does my reference look sideways?** 比较同一文件的本地显示、上传预览和下载结果。若预览就歪，先换成方向已经校正的单张副本，不先切模型。 / If the upload preview is already sideways, verify and re-upload a correctly oriented copy before changing models. [方向排查 / Orientation checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-reference-orientation.md)
 
 **透明瓶商品图怎么交接？ / How do I hand off a clear-bottle product image?** 附一张同 SKU 的正对原片，标明瓶肩、标签和看得见的真实液面；净含量另附批准资料。 / Include a straight-on photo showing the bottle shoulder, label and visible fill line; keep approved net quantity data separate. [液面验收 / Fill-line checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/nano-banana-2-1-product-fill-level.md)
