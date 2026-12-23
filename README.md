@@ -104,6 +104,8 @@ For a practical product-video workflow, see the [Seedance 2.5 ecommerce guide](h
 
 ### 商品视频从图还是从视频开始？ / Product still or motion reference?
 
+**同一对商品照片试两个版本 / Compare from the same pair of photos.** 如果已有核准的开合照片，可在 [Seedance 2.6 Flash 中文](https://flux-art.cn/zh/models/seedance-2-6-flash) / [English](https://flux-art.cn/en/models/seedance-2-6-flash)试动作；必须交付 4K 时走 [Seedance 2.6 中文](https://flux-art.cn/zh/models/seedance-2-6) / [English](https://flux-art.cn/en/models/seedance-2-6)。 / Use the same approved photos and shot brief for both models; if the deliverable requires 4K, use the 2.6 workspace. [商品首尾帧选型 / Start and end frame comparison](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/models/seedance-2-6-vs-flash-product-video.md)
+
 - 手头是已验收商品图、想用文字描述镜头动作：查看 [MiniMax H3 中文](https://flux-art.cn/zh/models/minimax-h3) / [English](https://flux-art.cn/en/models/minimax-h3)。
 - 手头有可用的参考视频、要借用镜头路径：查看 [Magi-2 中文](https://flux-art.cn/zh/models/magi-2) / [English](https://flux-art.cn/en/models/magi-2)。
 
