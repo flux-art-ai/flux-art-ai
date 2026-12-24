@@ -183,6 +183,8 @@ Flux Art 当前 [Nano Banana 2.1 工作台](https://flux-art.cn/zh/models/nano-b
 
 需要从单张图片中提取指定主体时，可打开[智能抠图中文工具](https://flux-art.cn/zh/ai-tools/remove-background)或 [Background Remover English tool](https://flux-art.cn/en/ai-tools/remove-background)。工具页说明可描述保留主体并输出透明 PNG，同时提醒细节与构图可能变化。提交前后都对照原图检查边缘、孔洞、标签、颜色和透明部件；结果未通过时，不要把它作为商品事实基线。
 
+**混合商品图逐张指定 / Specify mixed product photos individually.** 在[批量抠图](https://flux-art.cn/zh/ai-tools/batch-cutout) / [Batch Background Remover](https://flux-art.cn/en/ai-tools/batch-cutout)里，单独标明哪张要保留配件、哪张只要商品本体；未填写的图片使用自动识别。 / Specify exceptions image by image; blank entries use auto detection. [批量主体选择 / Batch subject selection](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/batch-product-cutout-subject-selection.md)
+
 透明商品图上传后显示黑底时，拿实际上传件和页面使用的图片做对比，不用截图代替原文件。 / If a transparent product image looks black after upload, compare the uploaded file with the image actually served before re-editing. [透明 PNG 交付排查 / Transparent PNG delivery checks](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/01-white-background.md#透明-png-上传后变黑怎么排查)。
 
 For a transparent cutout, use the separate [Background Remover workspace](https://flux-art.cn/en/ai-tools/remove-background), describe the subject to keep, and review the PNG against its source. The tool page warns that details and composition may change. Use [Background Replace](https://flux-art.cn/en/ai-ecommerce/product-background) instead when the task is to place the complete product in a new scene; the two workflows are distinct.
