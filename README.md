@@ -52,6 +52,8 @@ Flux Art 的图片精细编辑工作流可在生成前用自由绘制、文字�
 
 按步骤操作：[图片圈选编辑工作流 / Annotated image-edit workflow](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/12-fine-edit-annotations.md)。
 
+**点选把商品和道具一起选中？ / Did click selection include the product and the prop?** 在[局部重绘](https://flux-art.cn/zh/ai-tools/local-repaint)（[EN](https://flux-art.cn/en/ai-tools/local-repaint)）提交前检查选区边缘：用擦除缩小误选，用涂抹补目标漏选。 / Refine the selection before submitting. If the prop hides a real product feature, use another photo of that SKU or reshoot. [误选排查 / Correcting a selection](https://github.com/flux-art-ai/flux-art-ecom-image-workflow/blob/main/docs/product-smart-selection-spill.md)
+
 ## GPT Image 2.5
 
 [GPT Image 2.5 中文使用入口](https://flux-art.cn/zh/models/gpt-image-2-5) · [English workspace](https://flux-art.cn/en/models/gpt-image-2-5) · [使用渠道与教程仓库 / Access and usage guides](https://github.com/flux-art-ai/gpt-image-2.5)
